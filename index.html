@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusPro | Abstract Social</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+
+    <nav>
+        <div class="nav-logo">NexusPro</div>
+        <div class="nav-icons">
+            <i class="fas fa-home active"></i>
+            <i class="fas fa-users"></i>
+            <i class="fas fa-video"></i>
+            <i class="fas fa-briefcase"></i>
+            <i class="fas fa-cog" onclick="toggleModal('settings-modal')"></i>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Sidebar Left -->
+        <div class="sidebar-left">
+            <div class="card" style="text-align: center;">
+                <div id="my-avatar-big" class="avatar" style="width: 80px; height: 80px; margin: 0 auto; font-size: 30px;">A</div>
+                <h3 style="margin-top:10px;">Alex Rivera</h3>
+                <p style="font-size:12px; color:var(--text-sub)">Software Architect</p>
+                <hr style="margin:15px 0; border:0; border-top:1px solid var(--border)">
+                <div style="display:flex; justify-content:space-between; font-size:13px;">
+                    <span>Followers</span><b id="stat-followers">1,402</b>
+                </div>
+                <div style="display:flex; justify-content:space-between; font-size:13px; margin-top:8px;">
+                    <span>Following</span><b id="stat-following">920</b>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="sidebar-title">Messages</div>
+                <div id="inbox-list"></div>
+            </div>
+        </div>
+
+        <!-- Feed Center -->
+        <div class="feed-main">
+            <!-- Stories -->
+            <div class="story-bar" id="story-list">
+                <div class="story-circle" style="background: linear-gradient(45deg, #1877f2, #00d2ff);" onclick="document.getElementById('file-story').click()">
+                    <div style="height:100%; display:flex; align-items:center; justify-content:center; color:white;"><i class="fas fa-plus"></i></div>
+                    <span>Add Story</span>
+                </div>
+            </div>
+
+            <!-- Create Post -->
+            <div class="card create-post">
+                <div class="post-top">
+                    <div class="avatar" style="background: #1877f2; width:40px; height:40px;">A</div>
+                    <input type="text" id="post-input-text" placeholder="What's on your mind, Alex?">
+                </div>
+                <div class="post-options">
+                    <div class="opt-item" onclick="document.getElementById('file-post').click()"><i class="fas fa-image"></i> Photo/Video</div>
+                    <div class="opt-item"><i class="fas fa-tag" style="color: #1877f2;"></i> Tag</div>
+                    <div class="opt-item"><i class="fas fa-smile" style="color: #f7b928;"></i> Feeling</div>
+                </div>
+                <div id="post-preview-box" style="display:none; text-align:center;">
+                    <img id="post-preview-img" style="width:100%; border-radius:10px; margin:10px 0;">
+                    <button class="btn btn-p" onclick="publishPost()">Post Now</button>
+                </div>
+            </div>
+
+            <div id="news-feed"></div>
+        </div>
+
+        <!-- Sidebar Right -->
+        <div class="sidebar-right">
+            <div class="card">
+                <div class="sidebar-title">Explore Media</div>
+                <div class="explore-grid" id="explore-gallery"></div>
+            </div>
+
+            <div class="card">
+                <div class="sidebar-title">Follow Suggestions</div>
+                <div id="follow-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden File Inputs -->
+    <input type="file" id="file-post" hidden accept="image/*,video/*" onchange="handleFile(this, 'post')">
+    <input type="file" id="file-story" hidden accept="image/*" onchange="handleFile(this, 'story')">
+
+    <!-- Settings Modal -->
+    <div class="modal" id="settings-modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="toggleModal('settings-modal')">&times;</span>
+            <h3 class="lang-set-title">Settings</h3>
+            <div style="margin-top:20px;">
+                <div class="msg-row" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i> <span>Switch Theme</span>
+                </div>
+                <div class="msg-row">
+                    <i class="fas fa-globe"></i>
+                    <select onchange="setLang(this.value)" style="border:none; background:transparent; color:var(--text); font-weight:600;">
+                        <option value="en">English</option>
+                        <option value="es">Español</option>
+                        <option value="fr">Français</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Story Viewer -->
+    <div class="modal" id="story-viewer" onclick="toggleModal('story-viewer')">
+        <div style="text-align:center;">
+            <img id="viewer-img" src="" style="max-height:80vh; border-radius:15px; border:3px solid white;">
+            <h2 id="viewer-name" style="color:white; margin-top:15px;"></h2>
+        </div>
+    </div>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
