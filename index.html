@@ -42,9 +42,9 @@
             </div>
         </div>
 
-        <!-- Feed Center -->
+       
         <div class="feed-main">
-            <!-- Stories -->
+            
             <div class="story-bar" id="story-list">
                 <div class="story-circle" style="background: linear-gradient(45deg, #1877f2, #00d2ff);" onclick="document.getElementById('file-story').click()">
                     <div style="height:100%; display:flex; align-items:center; justify-content:center; color:white;"><i class="fas fa-plus"></i></div>
@@ -52,7 +52,7 @@
                 </div>
             </div>
 
-            <!-- Create Post -->
+         
             <div class="card create-post">
                 <div class="post-top">
                     <div class="avatar" style="background: #1877f2; width:40px; height:40px;">A</div>
@@ -72,7 +72,7 @@
             <div id="news-feed"></div>
         </div>
 
-        <!-- Sidebar Right -->
+       
         <div class="sidebar-right">
             <div class="card">
                 <div class="sidebar-title">Explore Media</div>
@@ -86,11 +86,11 @@
         </div>
     </div>
 
-    <!-- Hidden File Inputs -->
+    
     <input type="file" id="file-post" hidden accept="image/*,video/*" onchange="handleFile(this, 'post')">
     <input type="file" id="file-story" hidden accept="image/*" onchange="handleFile(this, 'story')">
 
-    <!-- Settings Modal -->
+   
     <div class="modal" id="settings-modal">
         <div class="modal-content">
             <span class="close-btn" onclick="toggleModal('settings-modal')">&times;</span>
@@ -111,7 +111,7 @@
         </div>
     </div>
 
-    <!-- Story Viewer -->
+   
     <div class="modal" id="story-viewer" onclick="toggleModal('story-viewer')">
         <div style="text-align:center;">
             <img id="viewer-img" src="" style="max-height:80vh; border-radius:15px; border:3px solid white;">
