@@ -1,4 +1,4 @@
- // --- DATABASE ---
+ 
         const DATA = {
             users: [
                 { id: 1, name: "Sarah Connor", color: "#e91e63", role: "Designer" },
@@ -33,7 +33,6 @@
             fr: { title: "Paramètres" }
         };
 
-        // --- CORE FUNCTIONS ---
 
         function init() {
             document.getElementById('my-avatar-big').style.background = "#1877f2";
@@ -95,7 +94,7 @@
             `).join('');
         }
 
-        // --- HANDLERS ---
+       
 
         let currentUpload = null;
 
