@@ -10,7 +10,7 @@
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
         body { background: var(--bg); color: var(--text); transition: 0.3s; overflow-x: hidden; }
 
-        /* Navigation */
+      
         nav {
             background: var(--nav); height: 60px; display: flex; justify-content: space-between;
             align-items: center; padding: 0 5%; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid var(--border);
@@ -20,10 +20,9 @@
         .nav-icons i { font-size: 22px; color: var(--text-sub); cursor: pointer; position: relative; }
         .nav-icons i.active { color: var(--primary); }
 
-        /* Layout */
+       
         .container { max-width: 1300px; margin: 20px auto; display: grid; grid-template-columns: 300px 1fr 350px; gap: 20px; padding: 0 15px; }
 
-        /* Custom Avatars (No Faces) */
         .avatar { 
             width: 45px; height: 45px; border-radius: 50%; display: flex; 
             align-items: center; justify-content: center; color: white; 
@@ -31,7 +30,6 @@
             flex-shrink: 0;
         }
 
-        /* Stories */
         .story-bar { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 15px; scrollbar-width: none; }
         .story-circle { 
             min-width: 75px; height: 110px; border-radius: 12px; background: #ddd; 
@@ -39,15 +37,12 @@
         }
         .story-circle span { position: absolute; bottom: 5px; left: 5px; font-size: 10px; color: white; font-weight: 600; text-shadow: 1px 1px 2px black;}
 
-        /* Sidebar Sections */
         .card { background: var(--card); border-radius: 10px; padding: 20px; margin-bottom: 20px; border: 1px solid var(--border); }
         .sidebar-title { font-weight: 700; margin-bottom: 15px; color: var(--text-sub); font-size: 14px; text-transform: uppercase; }
 
-        /* Messaging */
         .msg-row { display: flex; gap: 12px; margin-bottom: 15px; cursor: pointer; padding: 8px; border-radius: 8px; }
         .msg-row:hover { background: var(--bg); }
 
-        /* Create Post */
         .create-post { display: flex; flex-direction: column; gap: 15px; }
         .post-top { display: flex; gap: 10px; }
         .post-top input { flex: 1; border-radius: 20px; border: 1px solid var(--border); padding: 10px 20px; background: var(--bg); color: var(--text); outline: none; }
@@ -55,21 +50,19 @@
         .opt-item { color: var(--text-sub); cursor: pointer; font-size: 14px; font-weight: 600; }
         .opt-item i { color: #45bd62; margin-right: 5px; }
 
-        /* Explore Grid */
         .explore-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
         .explore-item { width: 100%; height: 120px; object-fit: cover; border-radius: 8px; background: #000; border: 1px solid var(--border); cursor: pointer;}
 
-        /* Feed */
+        
         .post-card { margin-top: 20px; }
         .post-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
         .post-img { width: 100%; border-radius: 8px; margin: 12px 0; max-height: 500px; object-fit: cover; }
 
-        /* Modals */
+      
         .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 2000; justify-content: center; align-items: center; }
         .modal-content { background: var(--card); padding: 25px; border-radius: 15px; width: 450px; position: relative; }
         .close-btn { position: absolute; top: 15px; right: 20px; cursor: pointer; font-size: 24px; }
 
-        /* Buttons */
         .btn { padding: 8px 16px; border-radius: 6px; border: none; font-weight: 700; cursor: pointer; transition: 0.2s; }
         .btn-p { background: var(--primary); color: white; }
         .btn-p:hover { opacity: 0.9; }
